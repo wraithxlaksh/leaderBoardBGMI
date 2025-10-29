@@ -1,0 +1,66 @@
+[
+  {
+    "team": "Team lakshya",
+    "kills": 999,
+    "pos_points": 0,
+    "total_points": 999,
+    "eliminated": false,
+    "rank": 1
+  },
+  {
+    "team": "Team Scosssut",
+    "kills": 8,
+    "pos_points": 867,
+    "total_points": 875,
+    "eliminated": true,
+    "rank": 2
+  },
+  {
+    "team": "Team Jonathadddn",
+    "kills": 7,
+    "pos_points": 203,
+    "total_points": 210,
+    "eliminated": true,
+    "rank": 3
+  },
+  {
+    "team": "Team Omega",
+    "kills": 93,
+    "pos_points": 20,
+    "total_points": 113,
+    "eliminated": false,
+    "rank": 4
+  },
+  {
+    "team": "Team Gobddddlin",
+    "kills": 6,
+    "pos_points": 104,
+    "total_points": 110,
+    "eliminated": false,
+    "rank": 5
+  },
+  {
+    "team": "Team Scout",
+    "kills": 8,
+    "pos_points": 66,
+    "total_points": 74,
+    "eliminated": true,
+    "rank": 6
+  },
+  {
+    "team": "Team Jonathan",
+    "kills": 7,
+    "pos_points": 0,
+    "total_points": 7,
+    "eliminated": true,
+    "rank": 7
+  },
+  {
+    "team": "Team john",
+    "kills": 6,
+    "pos_points": 0,
+    "total_points": 6,
+    "eliminated": false,
+    "rank": 8
+  }
+]
